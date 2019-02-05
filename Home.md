@@ -1,7 +1,9 @@
 Welcome to the DeadLand_Mobile wiki!
 
 **Optimized zombie searching method and game dynamics from original game version**
+
 **Optimized graphics and rendering methods through LibGDX framework**
+
 **Developed for Android, IOS, Web and Desktop**
 
 This is a zombie survival game.
